@@ -4,7 +4,7 @@
 
 把一条提示词模板与多组变量组合，批量生成测试样本，导出 JSONL 或纯文本。
 
-[在线使用](https://modb-api.github.io/prompt-matrix/) · [AI 模型选型与接入指南](https://modb-api.github.io/ai-model-guide/) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=prompt-matrix&utm_content=readme)
+[在线使用](https://kit.modbapi.com/prompt-matrix/) · [AI 模型选型与接入指南](https://guide.modbapi.com/) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=prompt-matrix&utm_content=readme)
 
 ## 使用方法
 
@@ -34,4 +34,4 @@ JSONL 每行包含 id、variables 和 prompt。比较模型回答时用 id 对�
 
 每个变量先保留两个值。三组变量会得到八种组合，先抽查格式，再扩充样本。
 
-[GPT Image 2.6 Flare 与 Sunburst：海报小字测试](https://modb-api.github.io/ai-model-guide/guide-image-typography.html) · [gpt-image-2.6-flare](https://modb-api.github.io/ai-model-guide/gpt-image-2.6-flare.html) · [gpt-image-2.6-sunburst](https://modb-api.github.io/ai-model-guide/gpt-image-2.6-sunburst.html) · [Nano Banana API · 构图实验室](https://modb-api.github.io/nano-banana-api/) · [AI 模型回答盲测台 · Blind Pair Review](https://modb-api.github.io/llm-blind-test/)
+[GPT Image 2.6 Flare 与 Sunburst：海报小字测试](https://guide.modbapi.com/guide-image-typography.html) · [gpt-image-2.6-flare](https://guide.modbapi.com/gpt-image-2.6-flare.html) · [gpt-image-2.6-sunburst](https://guide.modbapi.com/gpt-image-2.6-sunburst.html) · [Nano Banana API · 构图实验室](https://kit.modbapi.com/nano-banana-api/) · [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/)

@@ -6,11 +6,11 @@ Start with two subjects and two styles. Expand the combinations, keep all other 
 
 ## Links
 
-- [Tool](https://modb-api.github.io/prompt-matrix/)
+- [Tool](https://kit.modbapi.com/prompt-matrix/)
 - [README](https://github.com/Modb-API/prompt-matrix/blob/main/README.en.md)
 - [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=prompt-matrix&utm_content=llms)
-- [GPT Image 2.6 Flare 与 Sunburst：海报小字测试](https://modb-api.github.io/ai-model-guide/guide-image-typography.html)
-- [gpt-image-2.6-flare](https://modb-api.github.io/ai-model-guide/gpt-image-2.6-flare.html)
-- [gpt-image-2.6-sunburst](https://modb-api.github.io/ai-model-guide/gpt-image-2.6-sunburst.html)
-- [Nano Banana API · 构图实验室](https://modb-api.github.io/nano-banana-api/)
-- [AI 模型回答盲测台 · Blind Pair Review](https://modb-api.github.io/llm-blind-test/)
+- [GPT Image 2.6 Flare 与 Sunburst：海报小字测试](https://guide.modbapi.com/guide-image-typography.html)
+- [gpt-image-2.6-flare](https://guide.modbapi.com/gpt-image-2.6-flare.html)
+- [gpt-image-2.6-sunburst](https://guide.modbapi.com/gpt-image-2.6-sunburst.html)
+- [Nano Banana API · 构图实验室](https://kit.modbapi.com/nano-banana-api/)
+- [AI 模型回答盲测台 · Blind Pair Review](https://kit.modbapi.com/llm-blind-test/)
