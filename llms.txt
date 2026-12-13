@@ -1,0 +1,16 @@
+# 提示词批量生成器 · Prompt Matrix / Prompt variation matrix
+
+> 把一条提示词模板与多组变量组合，批量生成测试样本，导出 JSONL 或纯文本。
+
+Start with two subjects and two styles. Expand the combinations, keep all other settings fixed and review the four prompts before exporting.
+
+## Links
+
+- [Tool](https://modb-api.github.io/prompt-matrix/)
+- [README](https://github.com/Modb-API/prompt-matrix/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=prompt-matrix&utm_content=llms)
+- [GPT Image 2.6 Flare 与 Sunburst：海报小字测试](https://modb-api.github.io/ai-model-guide/guide-image-typography.html)
+- [gpt-image-2.6-flare](https://modb-api.github.io/ai-model-guide/gpt-image-2.6-flare.html)
+- [gpt-image-2.6-sunburst](https://modb-api.github.io/ai-model-guide/gpt-image-2.6-sunburst.html)
+- [Nano Banana API · 构图实验室](https://modb-api.github.io/nano-banana-api/)
+- [AI 模型回答盲测台 · Blind Pair Review](https://modb-api.github.io/llm-blind-test/)
